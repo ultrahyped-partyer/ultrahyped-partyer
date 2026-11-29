@@ -17,11 +17,9 @@ $\color{#5B64D5}\textsf{I'm 20 bodily!}$
 
 $\color{#FFCCAA}\textsf{Mentally unstable/ill, might be dissociating, iwcare always !! W2i C+H always}$
 
-$\color{#5B64D5}\textsf{TWST area most likely, if not I'm with friends/party}$
+$\color{#5B64D5}\textsf{You should bmf! I'm looking for moots :D So feel free to hmu if you'd like to be moots}$
 
-$\color{#FFCCAA}\textsf{You should bmf! I'm looking for moots :D So feel free to hmu if you'd like to be moots}$
-
-$\color{#5B64D5}\textsf{Sign my ATA + read my neocities for some more info about me!}$
+$\color{#FFCCAA}\textsf{Sign my ATA + read my neocities for some more info about me!}$
 
 <img width="210" height="175" alt="image" src="https://github.com/user-attachments/assets/74e3c2f0-ebe5-4b56-83d5-dc4d4926f462" />
 
