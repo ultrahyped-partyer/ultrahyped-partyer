@@ -19,7 +19,7 @@ $\color{#FFCCAA}\textsf{Mentally unstable/ill, might be dissociating, iwcare alw
 
 $\color{#5B64D5}\textsf{TWST area most likely, if not I'm with friends/party}$
 
-$\color{#FFCCAA}\textsf{You should check out DaTura, it's a Japanese idol group! Super good music}$
+$\color{#FFCCAA}\textsf{You should bmf! I'm looking for moots :D So feel free to hmu if you'd like to be moots}$
 
 $\color{#5B64D5}\textsf{Sign my ATA + read my neocities for some more info about me!}$
 
