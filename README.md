@@ -11,7 +11,7 @@
 
 $\color{#5B64D5}\textsf{Helios/Minori/Eris}$
 
-$\color{#FFCCAA}\textsf{Any pronouns, but mainly she/her}$
+$\color{#FFCCAA}\textsf{Any pronouns, please cycle through them!!}$
 
 $\color{#5B64D5}\textsf{I'm 20 bodily!}$
 
