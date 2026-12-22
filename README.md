@@ -21,6 +21,8 @@ $\color{#5B64D5}\textsf{You should bmf! I'm looking for moots :D So feel free to
 
 $\color{#FFCCAA}\textsf{Sign my ATA + read my carrd for some more info about me!}$
 
+$\color{#5B64D5}\textsf{If you want me to sit with you, please invite me! I'm basically a vampire, I gotta be invited LOL.}$
+
 <img width="210" height="175" alt="image" src="https://github.com/user-attachments/assets/74e3c2f0-ebe5-4b56-83d5-dc4d4926f462" />
 
 <img width="1200" height="100" alt="image" src="https://github.com/user-attachments/assets/80a34856-018b-4d6c-99ce-7c19bc71cbd0" />
