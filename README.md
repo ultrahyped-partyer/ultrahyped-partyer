@@ -13,7 +13,7 @@ $\color{#5B64D5}\textsf{Helios/Minori/Eris}$
 
 $\color{#FFCCAA}\textsf{Any pronouns, please cycle through them!!}$
 
-$\color{#5B64D5}\textsf{I'm 20 bodily!}$
+$\color{#5B64D5}\textsf{I'm 20 bodily! Minors should iwc!}$
 
 $\color{#FFCCAA}\textsf{Mentally unstable/ill, might be dissociating, iwcare always !! W2i C+H always}$
 
